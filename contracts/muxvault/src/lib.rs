@@ -5,6 +5,7 @@ use soroban_sdk::contract;
 mod access;
 mod errors;
 mod events;
+mod pausable;
 mod storage;
 mod types;
 
