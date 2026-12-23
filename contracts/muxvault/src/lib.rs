@@ -10,6 +10,7 @@ mod policy;
 mod proposals;
 mod storage;
 mod types;
+mod vault;
 
 #[contract]
 pub struct MuxVaultContract;
