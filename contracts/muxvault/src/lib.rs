@@ -2,6 +2,7 @@
 
 use soroban_sdk::contract;
 
+mod access;
 mod errors;
 mod events;
 mod storage;
