@@ -3,6 +3,7 @@
 use soroban_sdk::contract;
 
 mod errors;
+mod types;
 
 #[contract]
 pub struct MuxVaultContract;
