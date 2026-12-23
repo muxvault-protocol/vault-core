@@ -3,6 +3,7 @@
 use soroban_sdk::contract;
 
 mod errors;
+mod events;
 mod types;
 
 #[contract]
