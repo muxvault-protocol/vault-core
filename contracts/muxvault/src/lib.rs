@@ -6,6 +6,7 @@ mod access;
 mod errors;
 mod events;
 mod pausable;
+mod policy;
 mod storage;
 mod types;
 
