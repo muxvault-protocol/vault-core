@@ -2,5 +2,7 @@
 
 use soroban_sdk::contract;
 
+mod errors;
+
 #[contract]
 pub struct MuxVaultContract;
