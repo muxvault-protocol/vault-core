@@ -1,4 +1,5 @@
 mod init_test;
+mod proposals_test;
 
 use soroban_sdk::{testutils::Address as _, vec, Address, Env, Vec};
 
