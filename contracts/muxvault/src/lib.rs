@@ -196,3 +196,6 @@ impl MuxVaultContract {
         storage::get_executed_payout(&env, &payout_id)
     }
 }
+
+#[cfg(test)]
+mod tests;
