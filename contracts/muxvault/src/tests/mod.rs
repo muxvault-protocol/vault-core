@@ -3,6 +3,7 @@ mod pause_test;
 mod payout_sweep_test;
 mod policy_test;
 mod proposals_test;
+mod ttl_test;
 
 use soroban_sdk::{testutils::Address as _, vec, Address, Env, Vec};
 
