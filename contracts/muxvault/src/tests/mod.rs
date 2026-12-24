@@ -1,4 +1,5 @@
 mod init_test;
+mod payout_sweep_test;
 mod policy_test;
 mod proposals_test;
 
